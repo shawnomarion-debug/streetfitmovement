@@ -28,7 +28,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 
@@ -590,64 +590,137 @@
 <!-- PACKAGES -->
 <hr class="rule"/>
 <div id="packages" class="bg-photo bg-packages" style="background:#000;">
-  <div class="section" style="padding-bottom:0;">
-    <p class="section-label reveal">Investment</p>
-    <h2 class="section-title reveal">Choose Your Protocol</h2>
-  </div>
-  <div class="section-inner">
-    <div class="pkg-grid reveal">
-      <div class="pkg-card">
-        <div class="pkg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 9v6M17.5 9v6M4 10.5v3M20 10.5v3M6.5 12h11"/></svg></div>
-        <div class="pkg-name">Basic Protocol</div>
-        <div class="pkg-price">₹6.5K</div>
-        <div class="pkg-period">per month</div>
-        <ul class="pkg-features">
-          <li>8 sessions / month</li>
-          <li>Personalised workout plan</li>
-          <li>Basic nutrition guidance</li>
-          <li>WhatsApp check-ins</li>
-          <li>Progress tracking</li>
-        </ul>
-        <a href="https://razorpay.com/payment-link/plink_TjPb4fRkjNsrdm"
-           target="_blank" rel="noopener" class="pkg-cta pkg-cta-dark">Start Basic →</a>
+  <div class="protocol-section">
+    <div class="protocol-header reveal">
+      <p class="protocol-kicker">Choose Your Protocol</p>
+      <h2 class="protocol-brand">TRAIN WITH SHANE</h2>
+      <p class="protocol-mode">ONLINE / OFFLINE PERSONAL TRAINING</p>
+      <p class="protocol-tagline">PERSONALISED COACHING. STRUCTURED TRAINING. LASTING PROGRESS.</p>
+    </div>
+
+    <section class="protocol-block reveal" aria-labelledby="individual-training">
+      <p class="protocol-number">01.</p>
+      <h3 id="individual-training">INDIVIDUAL TRAINING SESSIONS</h3>
+      <p class="protocol-intro">Flexible, one-to-one coaching sessions available through prior booking and scheduling.</p>
+      <div class="single-session-prices" aria-label="Individual session prices">
+        <span><strong>60-minute session</strong><b>₹2,000</b></span>
+        <span><strong>90-minute session</strong><b>₹2,500</b></span>
       </div>
-      <div class="pkg-card featured">
-        <div class="pkg-badge">Most Popular</div>
-        <div class="pkg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c1 3-1.5 4.5-1.5 7A3.5 3.5 0 0 0 14 13c0-1 .5-2 .5-2 1.5 1.5 2.5 3 2.5 5a5 5 0 0 1-10 0c0-4 5-5 5-13z"/></svg></div>
-        <div class="pkg-name">Premium Protocol</div>
-        <div class="pkg-price">₹9K</div>
-        <div class="pkg-period">per month</div>
-        <ul class="pkg-features">
-          <li>12 sessions / month</li>
-          <li>Dance + fitness fusion</li>
-          <li>Full nutrition plan</li>
-          <li>Daily accountability</li>
-          <li>Weekly video reviews</li>
-          <li>Priority scheduling</li>
-        </ul>
-        <a href="https://razorpay.com/payment-link/plink_TjQnOAy1Wif8Z9"
-           target="_blank" rel="noopener" class="pkg-cta pkg-cta-light">Start Premium →</a>
+    </section>
+
+    <section class="protocol-block reveal" aria-labelledby="exclusive-packages">
+      <p class="protocol-number">02.</p>
+      <h3 id="exclusive-packages">EXCLUSIVE COACHING PACKAGES</h3>
+      <p class="protocol-intro">Choose a coaching commitment that suits your goals, schedule and training frequency.</p>
+      <div class="protocol-validity"><strong>PACKAGE VALIDITY</strong><span>All monthly packages are valid for 30 days from activation unless otherwise specified.</span></div>
+
+      <div class="package-grid">
+        <article class="protocol-package">
+          <div class="package-heading">
+            <h4>ESSENTIAL</h4>
+            <p>4 SESSIONS</p>
+          </div>
+          <table>
+            <thead><tr><th>Session duration</th><th>Package price</th></tr></thead>
+            <tbody>
+              <tr><td>30 minutes</td><td>₹5,500</td></tr>
+              <tr><td>60 minutes</td><td>₹7,500</td></tr>
+              <tr><td>75 minutes</td><td>₹11,500</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="protocol-package featured">
+          <span class="protocol-package-label">PREFERRED PACKAGE RATES</span>
+          <div class="package-heading">
+            <h4>CONSISTENCY</h4>
+            <p>8 SESSIONS</p>
+          </div>
+          <table>
+            <thead><tr><th>Session duration</th><th>Package price</th></tr></thead>
+            <tbody>
+              <tr><td>30 minutes</td><td>₹12,000</td></tr>
+              <tr><td>60 minutes</td><td>₹15,000</td></tr>
+              <tr><td>75 minutes</td><td>₹19,000</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="protocol-package">
+          <span class="protocol-package-label">ENHANCED COMMITMENT RATES</span>
+          <div class="package-heading">
+            <h4>PERFORMANCE</h4>
+            <p>16 SESSIONS</p>
+          </div>
+          <table>
+            <thead><tr><th>Session duration</th><th>Package price</th></tr></thead>
+            <tbody>
+              <tr><td>30 minutes</td><td>₹26,000</td></tr>
+              <tr><td>60 minutes</td><td>₹30,000</td></tr>
+              <tr><td>75 minutes</td><td>₹34,000</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="protocol-package signature">
+          <span class="protocol-package-label">EXTENDED COACHING PROGRAMME</span>
+          <div class="package-heading">
+            <h4>SIGNATURE</h4>
+            <p>26 SESSIONS</p>
+          </div>
+          <div class="signature-validity">2 MONTHS PACKAGE VALIDITY</div>
+          <table>
+            <thead><tr><th>Session duration</th><th>Package price</th></tr></thead>
+            <tbody>
+              <tr><td>30 minutes</td><td>₹36,000</td></tr>
+              <tr><td>60 minutes</td><td>₹49,000</td></tr>
+              <tr><td>75 minutes</td><td>₹53,000</td></tr>
+            </tbody>
+          </table>
+          <p class="signature-desc">An extended coaching commitment designed to encourage consistency, structured progression and long-term development.</p>
+        </article>
       </div>
-      <div class="pkg-card">
-        <div class="pkg-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7l4 4 5-7 5 7 4-4-1.5 12H4.5z"/><path d="M4.5 20h15"/></svg></div>
-        <div class="pkg-name">Pro Package</div>
-        <div class="pkg-price">₹14K</div>
-        <div class="pkg-period">per month</div>
-        <ul class="pkg-features">
-          <li>Unlimited sessions</li>
-          <li>Full dance curriculum</li>
-          <li>Elite nutrition coaching</li>
-          <li>24/7 direct access</li>
-          <li>Competition prep</li>
-          <li>Choreography included</li>
-        </ul>
-        <a href="https://wa.me/918830067403?text=Hi%20Shane!%20I%27m%20interested%20in%20the%20Pro%20Package%20%28%E2%82%B914000%29."
-           target="_blank" rel="noopener" class="pkg-cta pkg-cta-dark">Start Pro →</a>
+    </section>
+
+    <section class="protocol-block protocol-policies reveal" aria-labelledby="training-policies">
+      <p class="protocol-number">03.</p>
+      <h3 id="training-policies">TRAINING COMMITMENT &amp; POLICIES</h3>
+      <div class="policy-grid">
+        <article>
+          <h4>PAYMENTS &amp; BOOKING</h4>
+          <ul>
+            <li>All package fees must be paid in advance.</li>
+            <li>Individual sessions require prior booking and confirmation.</li>
+          </ul>
+        </article>
+        <article>
+          <h4>SESSION VALIDITY &amp; RESCHEDULING</h4>
+          <ul>
+            <li>Unused sessions cannot be carried forward beyond the package validity period.</li>
+            <li>Rescheduled package sessions will be accommodated through online training.</li>
+            <li>A minimum of 6 hours' advance notice is required for cancellations.</li>
+          </ul>
+        </article>
+        <article>
+          <h4>CONSISTENCY &amp; ACCOUNTABILITY</h4>
+          <ul>
+            <li>Assigned homework and independent training guidelines must be followed during travel, work trips or periods when regular sessions are unavailable.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="protocol-close reveal">
+      <h3>YOUR COMMITMENT. YOUR PROGRESS.</h3>
+      <p>Choose a coaching plan that aligns with your goals, lifestyle and commitment.</p>
+      <p>Experience structured training, personalised guidance and dedicated coaching designed to build consistency, improve performance and support long-term progress.</p>
+      <p class="protocol-thanks">Thank you for your continued trust and support.</p>
+      <p>Looking forward to progressing together. See you in class!</p>
+      <div class="protocol-signature">
+        <strong>SHANE MENDES</strong>
+        <span>TRAIN WITH SHANE</span>
       </div>
     </div>
-    <p style="text-align:center;font-size:0.72rem;color:rgba(255,255,255,0.2);letter-spacing:0.1em;margin-top:2rem;">
-      All packages include a free 15-min WhatsApp consultation &nbsp;·&nbsp; Workshop bookings are separately quoted
-    </p>
   </div>
 </div>
 
